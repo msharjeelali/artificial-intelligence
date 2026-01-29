@@ -1,0 +1,4 @@
+[server]
+headless = false
+enableCORS = false
+port = 8501
